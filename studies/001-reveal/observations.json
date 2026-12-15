@@ -1,0 +1,197 @@
+{
+  "18": {
+    "all_masks": {
+      "period_count": 1,
+      "classes": 8192,
+      "nonzero_example": null
+    },
+    "decoding": {
+      "passive": {
+        "classes": 448,
+        "ambiguous": 98,
+        "witness": [
+          "0000010110000",
+          "0000011010000"
+        ]
+      },
+      "1": {
+        "classes": 718,
+        "ambiguous": 4,
+        "witness": [
+          "0010100111000",
+          "0100011000101"
+        ]
+      },
+      "-1,1": {
+        "classes": 936,
+        "ambiguous": 1,
+        "witness": [
+          "0001100011000",
+          "0110011100101"
+        ]
+      },
+      "-1,0,1": {
+        "classes": 1152,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6": {
+        "classes": 6272,
+        "ambiguous": 0,
+        "witness": null
+      }
+    },
+    "hidden": 1024,
+    "coalesced_after_one_step": 1024,
+    "revealed_by_offset": {
+      "-6": 0,
+      "-5": 0,
+      "-4": 0,
+      "-3": 0,
+      "-2": 0,
+      "-1": 1024,
+      "0": 0,
+      "1": 1024,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "example_zero_center": "0000010100000"
+  },
+  "126": {
+    "all_masks": {
+      "period_count": 2,
+      "classes": 4096,
+      "nonzero_example": 8191
+    },
+    "decoding": {
+      "passive": {
+        "classes": 258,
+        "ambiguous": 258,
+        "witness": [
+          "0000010111110",
+          "0000011000000"
+        ]
+      },
+      "1": {
+        "classes": 543,
+        "ambiguous": 543,
+        "witness": [
+          "0000101111111",
+          "0000110000000"
+        ]
+      },
+      "-1,1": {
+        "classes": 900,
+        "ambiguous": 900,
+        "witness": [
+          "0010111111111",
+          "0011000000000"
+        ]
+      },
+      "-1,0,1": {
+        "classes": 961,
+        "ambiguous": 961,
+        "witness": [
+          "0010111111111",
+          "0011000000000"
+        ]
+      },
+      "-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6": {
+        "classes": 3844,
+        "ambiguous": 3844,
+        "witness": [
+          "0011000111111",
+          "0100111000000"
+        ]
+      }
+    },
+    "hidden": 512,
+    "coalesced_after_one_step": 512,
+    "revealed_by_offset": {
+      "-6": 0,
+      "-5": 0,
+      "-4": 0,
+      "-3": 0,
+      "-2": 512,
+      "-1": 512,
+      "0": 0,
+      "1": 512,
+      "2": 512,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "example_zero_center": "0000010010000"
+  },
+  "90": {
+    "all_masks": {
+      "period_count": 8192,
+      "classes": 1,
+      "nonzero_example": 1
+    },
+    "decoding": {
+      "passive": {
+        "classes": 1,
+        "ambiguous": 1,
+        "witness": [
+          "0000000000000",
+          "0000001000000"
+        ]
+      },
+      "1": {
+        "classes": 1,
+        "ambiguous": 1,
+        "witness": [
+          "0000000000000",
+          "0000001000000"
+        ]
+      },
+      "-1,1": {
+        "classes": 1,
+        "ambiguous": 1,
+        "witness": [
+          "0000000000000",
+          "0000001000000"
+        ]
+      },
+      "-1,0,1": {
+        "classes": 1,
+        "ambiguous": 1,
+        "witness": [
+          "0000000000000",
+          "0000001000000"
+        ]
+      },
+      "-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6": {
+        "classes": 1,
+        "ambiguous": 1,
+        "witness": [
+          "0000000000000",
+          "0000001000000"
+        ]
+      }
+    },
+    "hidden": 4096,
+    "coalesced_after_one_step": 0,
+    "revealed_by_offset": {
+      "-6": 0,
+      "-5": 0,
+      "-4": 0,
+      "-3": 0,
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "example_zero_center": null
+  }
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "base": "main",
+    "draft": true,
+    "head": "e9d8499e3b9baa92a8b317c81141c3e68646fdfd",
+    "number": 334,
+    "title": "Phase-scramble memory test: what bond placement preserves"
+  },
+  {
+    "base": "main",
+    "draft": true,
+    "head": "1a1a5528c97265fcf583cbad064b4749b3cb28ca",
+    "number": 332,
+    "title": "Rule 110: full-line counterexample and almost-sure reconstruction"
+  },
+  {
+    "base": "main",
+    "draft": true,
+    "head": "e16e7903f1cc9390654b7de5a8907a27a29d00a5",
+    "number": 331,
+    "title": "Groovy lab pilot: exact depth-two closure with positive erasure"
+  },
+  {
+    "base": "main",
+    "draft": true,
+    "head": "4883bd96975a45dec29274630f3b134e309ed3d6",
+    "number": 330,
+    "title": "Integrate and review the October units; shorten the entry pages"
+  },
+  {
+    "base": "gather/jet-gqr-256-fibonacci-20261007",
+    "draft": true,
+    "head": "ebffd1803044ae67c51b180b790105ff9a9c58dc",
+    "number": 329,
+    "title": "Research: full-line jet autonomy and hidden-phase audit"
+  },
+  {
+    "base": "gather/jet-control-panel-20261007",
+    "draft": true,
+    "head": "a57e7e6e08fa23e6452f2cc86f0eaf81796c94dc",
+    "number": 328,
+    "title": "Research: 256-rule GQR fiber census and Rule 54 invariance"
+  },
+  {
+    "base": "gather/commutator-jet-fibers-20261007",
+    "draft": true,
+    "head": "327489586320f06dec6fd9ac60e861a5727c055b",
+    "number": 327,
+    "title": "Research: commutator jet controls 54, 30, 90"
+  },
+  {
+    "base": "gather/commutator-jet-language-20261007",
+    "draft": true,
+    "head": "68768df68849d9e649760ac8b17d7c014543325f",
+    "number": 326,
+    "title": "Research: residual fibers of the commutator jet"
+  },
+  {
+    "base": "gather/commutator-jet-20261007",
+    "draft": true,
+    "head": "1059cd8d3e434bd3b52aa2b618fedbf8416986d5",
+    "number": 325,
+    "title": "Research: symbolic language of the commutator jet"
+  },
+  {
+    "base": "gather/rule110-latent-q-20261007",
+    "draft": true,
+    "head": "7a257bd30bc2d131bcacb08d88d84be27a8e823e",
+    "number": 324,
+    "title": "Research: intrinsic D-G-Q-R commutator jet"
+  },
+  {
+    "base": "main",
+    "draft": true,
+    "head": "953978e626c40673cc6646c318f1a9d63f0f700f",
+    "number": 323,
+    "title": "Research: exact latent Q bounds Rule-110 parity/G compression"
+  },
+  {
+    "base": "gather/matched-history-transport-20261007",
+    "draft": true,
+    "head": "6eab1fe4fb08648e405d3c7d3768e61276de4024",
+    "number": 322,
+    "title": "Research: Rule 110 parity-G closure"
+  },
+  {
+    "base": "main",
+    "draft": true,
+    "head": "2a142541ff9bb5e5c6322fb1c7ed8bafd991ce36",
+    "number": 321,
+    "title": "Research: Rule 62 vs 110 history transport"
+  },
+  {
+    "base": "main",
+    "draft": true,
+    "head": "ed4f776c1e0b83efef828c2579d5921bb0ac5779",
+    "number": 320,
+    "title": "Research: asymptotic closure scaling"
+  },
+  {
+    "base": "main",
+    "draft": true,
+    "head": "41e57570054d6bf9a375cae0456ba7897472799a",
+    "number": 319,
+    "title": "Research: asymptotic-closure wedge"
+  },
+  {
+    "base": "main",
+    "draft": true,
+    "head": "e318132332eaeb41b0cf8272483ddb0a677035e0",
+    "number": 318,
+    "title": "Research: asymptotic closure under minimal repair"
+  },
+  {
+    "base": "main",
+    "draft": true,
+    "head": "f073b636bfda655695a2688ea1890976b11d9f8f",
+    "number": 316,
+    "title": "Research: typed difference geometry of the lift"
+  }
+]

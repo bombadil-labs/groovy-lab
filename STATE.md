@@ -2,7 +2,9 @@
 
 Groovy Lab is a fourth Bombadil Lab. The daily director pass covers it.
 No recurring Groovy worker, compute allocation or independent reviewer is
-registered. The source archive and sibling queues are unchanged.
+registered. The source archive is unchanged. The [independent review request](https://github.com/bombadil-labs/groovy-lab/issues/1)
+and [Research Lab question](https://github.com/bombadil-labs/research-lab/issues/122)
+are open for triage. Neither assigns a worker.
 
 | ID | Status | Next discriminator |
 |---|---|---|

@@ -1,3 +1,5 @@
+<img align="right" width="84" height="84" src="assets/lab-seal.svg" alt="">
+
 # Groovy Lab
 
 **How do worlds become intelligible to observers?**
